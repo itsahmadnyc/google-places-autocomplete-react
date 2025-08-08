@@ -2,9 +2,10 @@
   "name": "google-places-autocomplete-react",
   "version": "1.0.14",
   "description": "A lightweight React component for Google Places autocomplete.",
-  "main": "src/index.jsx",
-  "module": "src/index.jsx",
-  "types": "src/index.d.ts",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
   "keywords": [
     "google places",
     "react",
@@ -24,6 +25,15 @@
     "url": "https://github.com/itsahmadnyc/google-places-autocomplete-react.git"
   },
   "license": "MIT",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "rollup -c && copyfiles src/index.d.ts dist",
+    "prepublishOnly": "npm run build"
+  },
   "dependencies": {
     "prop-types": "^15.8.1",
     "react": "^18.2.0"
@@ -32,7 +42,16 @@
     "react": "^18.0.0"
   },
   "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "@babel/preset-react": "^7.22.0",
     "eslint": "^8.50.0",
-    "prettier": "^3.1.0"
+    "prettier": "^3.1.0",
+    "rollup": "^4.0.0",
+    "@rollup/plugin-babel": "^6.0.0",
+    "@rollup/plugin-node-resolve": "^15.2.0",
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-terser": "^0.4.0",
+    "copyfiles": "^2.4.1"
   }
 }

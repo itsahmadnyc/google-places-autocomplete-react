@@ -1,3 +1,3 @@
-import GooglePlacesAutocomplete from "./GooglePlacesAutocomplete";
+import GooglePlacesAutocomplete from "./GooglePlacesAutocomplete.jsx";
 
 export default GooglePlacesAutocomplete;

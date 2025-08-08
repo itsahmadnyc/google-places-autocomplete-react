@@ -31,7 +31,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "rollup -c && copyfiles src/index.d.ts dist",
+    "build": "node init && rollup -c && copyfiles src/index.d.ts dist",
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
